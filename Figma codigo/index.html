@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Layout Inclinado</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-container">
+        <div class="grid-item item-1"></div>
+        <div class="grid-item item-2"></div>
+        <div class="grid-item item-3"></div>
+        <div class="grid-item item-4"></div>
+        <div class="grid-item item-5"></div>
+        <div class="grid-item item-6"></div>
+        <div class="grid-item item-7"></div>
+        <div class="grid-item item-8"></div>
+        <div class="grid-item item-9"></div>
+        <div class="grid-item item-10"></div>
+        
+        <div class="content-overlay">
+            <h1 class="logo">APES</h1>
+            <form id="loginForm" class="login-form"> 
+                <input type="email" id="email" placeholder="Email" class="input-field email-field">
+                <input type="password" id="password" placeholder="Senha" class="input-field password-field">
+                <button type="submit" class="submit-button">Entrar</button>
+            </form>
+            <p id="errorMessage" style="color: red; margin-top: 10px; font-weight: bold;"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>
